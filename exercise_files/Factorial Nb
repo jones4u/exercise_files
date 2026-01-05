@@ -1,0 +1,5 @@
+n!=n*(n-2)*(n-2)
+def factorial(n):
+
+
+def
